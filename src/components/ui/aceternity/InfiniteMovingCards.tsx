@@ -104,25 +104,25 @@ export const InfiniteMovingCards = ({
         {items.map((item, idx) => (
           <li
             key={item.id + "-" + idx}
-            className="w-[320px] sm:w-[380px] max-w-full relative rounded-[28px] border border-[#F3E1E5] flex-shrink-0 clay-card p-6 flex flex-col justify-between bg-white shadow-[0_12px_28px_rgba(212,91,122,0.06),_inset_0_2px_4px_rgba(255,255,255,0.95)] hover:border-[#F8CAD5] transition-colors"
+            className="w-[320px] sm:w-[380px] max-w-full relative rounded-[28px] border border-[#EDE3D5] flex-shrink-0 luxe-card p-6 flex flex-col justify-between bg-white shadow-[0_12px_32px_rgba(41,40,37,0.05)] hover:border-[#C9A45C]/50 transition-all duration-300"
           >
             <div>
               {/* Star Rating */}
-              <div className="flex text-[#FFBF00] mb-3">
+              <div className="flex text-[#C9A45C] mb-3">
                 {[...Array(item.rating || 5)].map((_, i) => (
                   <span key={i} className="text-sm">★</span>
                 ))}
               </div>
-              <p className="text-xs sm:text-sm text-[#382025] leading-relaxed italic font-serif">
+              <p className="text-xs sm:text-sm text-[#292825] leading-relaxed italic font-serif">
                 "{item.quote}"
               </p>
             </div>
-            <div className="mt-4 pt-4 border-t border-[#F3E1E5] flex items-center justify-between">
+            <div className="mt-4 pt-4 border-t border-[#EDE3D5]/80 flex items-center justify-between">
               <div>
-                <h4 className="font-serif font-bold text-xs text-[#382025]">
+                <h4 className="font-serif font-bold text-xs text-[#24483B]">
                   {item.name}
                 </h4>
-                <p className="text-[11px] text-[#8B5E6B]">{item.title}</p>
+                <p className="text-[11px] text-[#706E6B] font-medium">{item.title}</p>
               </div>
               <span className="text-emerald-600 text-sm font-bold">✓</span>
             </div>

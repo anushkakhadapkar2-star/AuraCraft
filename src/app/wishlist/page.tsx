@@ -47,7 +47,7 @@ export default async function WishlistPage() {
           </p>
           <Link 
             href="/shop"
-            className="clay-btn px-8 py-3 rounded-2xl text-xs font-bold shadow-[0_6px_16px_rgba(212,91,122,0.35)]"
+            className="clay-btn px-8 py-3 rounded-2xl text-xs font-bold shadow-[0_6px_16px_rgba(36,72,59,0.25)]"
           >
             Explore Collection
           </Link>

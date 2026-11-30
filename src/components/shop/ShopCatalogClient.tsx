@@ -330,7 +330,7 @@ export function ShopCatalogClient({
                 setSearchQuery(e.target.value);
                 updateUrl(undefined, undefined, e.target.value);
               }}
-              className="w-full pl-9 pr-8 py-2 text-xs rounded-full bg-[#FAF7F2] border border-[#E6DDCF] text-[#292825] placeholder:text-[#A88C94] focus:outline-none focus:border-[#A8B8A0] focus:ring-4 focus:ring-[#EDE3D5]/20 focus:bg-white transition-all shadow-[inset_0_2px_4px_rgba(212,91,122,0.05)]"
+              className="w-full pl-9 pr-8 py-2 text-xs rounded-full bg-[#FAF7F2] border border-[#E6DDCF] text-[#292825] placeholder:text-[#A88C94] focus:outline-none focus:border-[#24483B] focus:ring-4 focus:ring-[#EDE3D5]/40 focus:bg-white transition-all shadow-[inset_0_2px_4px_rgba(36,72,59,0.04)]"
             />
             {searchQuery && (
               <button
@@ -357,7 +357,7 @@ export function ShopCatalogClient({
             }}
             className={`px-4 py-2 rounded-2xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 shrink-0 ${
               !selectedCategory
-                ? "clay-btn shadow-[0_4px_12px_rgba(212,91,122,0.35)]"
+                ? "clay-btn shadow-[0_4px_12px_rgba(36,72,59,0.25)]"
                 : "clay-btn-secondary"
             }`}
           >
@@ -379,7 +379,7 @@ export function ShopCatalogClient({
                 }}
                 className={`px-4 py-2 rounded-2xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 shrink-0 ${
                   isSelected
-                    ? "clay-btn shadow-[0_4px_12px_rgba(212,91,122,0.35)]"
+                    ? "clay-btn shadow-[0_4px_12px_rgba(36,72,59,0.25)]"
                     : "clay-btn-secondary"
                 }`}
               >
@@ -406,7 +406,7 @@ export function ShopCatalogClient({
             }}
             className={`px-4 py-2 rounded-2xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 shrink-0 ${
               selectedGender === "all"
-                ? "clay-btn shadow-[0_4px_12px_rgba(212,91,122,0.35)]"
+                ? "clay-btn shadow-[0_4px_12px_rgba(36,72,59,0.25)]"
                 : "clay-btn-secondary"
             }`}
           >
@@ -424,7 +424,7 @@ export function ShopCatalogClient({
             }}
             className={`px-4 py-2 rounded-2xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 shrink-0 ${
               selectedGender === "men"
-                ? "clay-btn shadow-[0_4px_12px_rgba(212,91,122,0.35)]"
+                ? "clay-btn shadow-[0_4px_12px_rgba(36,72,59,0.25)]"
                 : "clay-btn-secondary"
             }`}
           >
@@ -442,7 +442,7 @@ export function ShopCatalogClient({
             }}
             className={`px-4 py-2 rounded-2xl text-xs font-bold whitespace-nowrap transition-all cursor-pointer flex items-center gap-1.5 shrink-0 ${
               selectedGender === "women"
-                ? "clay-btn shadow-[0_4px_12px_rgba(212,91,122,0.35)]"
+                ? "clay-btn shadow-[0_4px_12px_rgba(36,72,59,0.25)]"
                 : "clay-btn-secondary"
             }`}
           >
@@ -675,7 +675,7 @@ export function ShopCatalogClient({
                     setSelectedSort(e.target.value);
                     updateUrl(undefined, e.target.value);
                   }}
-                  className="appearance-none bg-[#FAF7F2] border border-[#E6DDCF] rounded-xl py-2 pl-3.5 pr-8 text-xs font-bold text-[#292825] focus:outline-none focus:border-[#A8B8A0] cursor-pointer shadow-[inset_0_1px_2px_rgba(212,91,122,0.05)]"
+                  className="appearance-none bg-[#FAF7F2] border border-[#E6DDCF] rounded-xl py-2 pl-3.5 pr-8 text-xs font-bold text-[#292825] focus:outline-none focus:border-[#24483B] cursor-pointer shadow-[inset_0_1px_2px_rgba(36,72,59,0.04)]"
                 >
                   <option value="newest">Newest Arrivals</option>
                   <option value="price_asc">Price: Low to High</option>
@@ -797,7 +797,7 @@ export function ShopCatalogClient({
               </p>
               <button
                 onClick={handleClearAll}
-                className="clay-btn px-6 py-2.5 rounded-2xl text-xs font-bold inline-flex items-center gap-2 shadow-[0_6px_16px_rgba(212,91,122,0.35)]"
+                className="clay-btn px-6 py-2.5 rounded-2xl text-xs font-bold inline-flex items-center gap-2 shadow-[0_6px_16px_rgba(36,72,59,0.25)]"
               >
                 <RotateCcw className="w-3.5 h-3.5" /> Reset Filters
               </button>
@@ -969,7 +969,7 @@ export function ShopCatalogClient({
               </button>
               <button
                 onClick={() => setIsMobileDrawerOpen(false)}
-                className="clay-btn flex-2 py-3 text-xs font-bold shadow-[0_6px_16px_rgba(212,91,122,0.35)]"
+                className="clay-btn flex-2 py-3 text-xs font-bold shadow-[0_6px_16px_rgba(36,72,59,0.25)]"
               >
                 Show {filteredProducts.length} Items
               </button>

@@ -998,7 +998,7 @@ export function CustomGiftsClient() {
         <div className="lg:col-span-7 xl:col-span-8 space-y-8">
           
           {/* STEP 1: CHOOSE BOX */}
-          <section className="bg-white rounded-[32px] p-6 sm:p-8 border border-[#EDE3D5] shadow-[0_4px_24px_rgba(212,91,122,0.05)] space-y-5">
+          <section className="bg-white rounded-[32px] p-6 sm:p-8 border border-[#EDE3D5] shadow-[0_4px_24px_rgba(41,40,37,0.04)] space-y-5">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-3">
                 <span className="w-8 h-8 rounded-full bg-[#EDE3D5] text-[#24483B] font-bold text-sm flex items-center justify-center border border-[#EDE3D5]">
@@ -1027,7 +1027,7 @@ export function CustomGiftsClient() {
                     onClick={() => setSelectedBox(box)}
                     className={`p-4 rounded-2xl border transition-all cursor-pointer flex flex-col justify-between group ${
                       isSelected
-                        ? "bg-[#FAF7F2] border-[#24483B] ring-2 ring-[#24483B]/20 shadow-[0_6px_20px_rgba(212,91,122,0.12)]"
+                        ? "bg-[#FAF7F2] border-[#24483B] ring-2 ring-[#24483B]/20 shadow-[0_6px_20px_rgba(36,72,59,0.12)]"
                         : "bg-white border-[#EDE3D5] hover:border-[#A8B8A0] hover:shadow-xs"
                     }`}
                   >
@@ -1066,7 +1066,7 @@ export function CustomGiftsClient() {
           </section>
 
           {/* STEP 2: FILL THE BOX WITH GIFTS */}
-          <section className="bg-white rounded-[32px] p-6 sm:p-8 border border-[#EDE3D5] shadow-[0_4px_24px_rgba(212,91,122,0.05)] space-y-6">
+          <section className="bg-white rounded-[32px] p-6 sm:p-8 border border-[#EDE3D5] shadow-[0_4px_24px_rgba(41,40,37,0.04)] space-y-6">
             <div className="space-y-4">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
@@ -1339,7 +1339,7 @@ export function CustomGiftsClient() {
                       key={item.id}
                       className={`rounded-2xl p-3.5 border transition-all flex flex-col justify-between group ${
                         isInBox
-                          ? "bg-[#FAF7F2] border-[#24483B] shadow-[0_4px_16px_rgba(212,91,122,0.08)]"
+                          ? "bg-[#FAF7F2] border-[#24483B] shadow-[0_4px_16px_rgba(36,72,59,0.1)]"
                           : "bg-white border-[#EDE3D5] hover:border-[#A8B8A0]"
                       }`}
                     >
@@ -1415,7 +1415,7 @@ export function CustomGiftsClient() {
           </section>
 
           {/* STEP 3: PERSONALIZED LOVE NOTE & WAX SEAL */}
-          <section className="bg-white rounded-[32px] p-6 sm:p-8 border border-[#EDE3D5] shadow-[0_4px_24px_rgba(212,91,122,0.05)] space-y-6">
+          <section className="bg-white rounded-[32px] p-6 sm:p-8 border border-[#EDE3D5] shadow-[0_4px_24px_rgba(41,40,37,0.04)] space-y-6">
             <div className="flex items-center gap-3">
               <span className="w-8 h-8 rounded-full bg-[#EDE3D5] text-[#24483B] font-bold text-sm flex items-center justify-center border border-[#EDE3D5]">
                 3
@@ -1550,7 +1550,7 @@ export function CustomGiftsClient() {
         {/* ================= RIGHT COLUMN: LIVE BOX VISUALIZER & PAYMENT (4-5 COLS) ================= */}
         <div className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-24 space-y-6">
           
-          <div className="bg-white rounded-[32px] border border-[#EDE3D5] p-6 shadow-[0_12px_36px_rgba(212,91,122,0.12)] space-y-5">
+          <div className="bg-white rounded-[32px] border border-[#EDE3D5] p-6 shadow-[0_12px_36px_rgba(41,40,37,0.08)] space-y-5">
             
             {/* Header & Item Count Badge */}
             <div className="flex items-center justify-between pb-3 border-b border-[#EDE3D5]">
@@ -1676,7 +1676,7 @@ export function CustomGiftsClient() {
               type="button"
               onClick={handleProceedToPayment}
               disabled={totalItemCount === 0}
-              className="w-full clay-btn py-4 rounded-2xl text-xs font-bold shadow-[0_8px_24px_rgba(212,91,122,0.4)] flex items-center justify-center gap-2 cursor-pointer active:scale-95 transition-transform disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full clay-btn py-4 rounded-2xl text-xs font-bold shadow-[0_8px_24px_rgba(36,72,59,0.25)] flex items-center justify-center gap-2 cursor-pointer active:scale-95 transition-transform disabled:opacity-50 disabled:cursor-not-allowed"
             >
               <CreditCard className="w-4 h-4" />
               <span>Proceed to Payment & Order →</span>

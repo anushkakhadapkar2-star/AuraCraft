@@ -54,9 +54,9 @@ export default async function CategoriesPage() {
     <div className="flex-grow pb-16 max-w-7xl mx-auto w-full">
       {/* Category Header */}
       <section className="mb-10 md:mb-14 text-center max-w-3xl mx-auto fade-in-up">
-        <div className="clay-badge mb-4">
+        <div className="luxe-badge mb-4">
           <Sparkles className="w-3.5 h-3.5 text-[#C9A45C]" />
-          <span>Artisan Handmade Collections</span>
+          <span>Atelier Handmade Collections</span>
         </div>
         <h1 className="font-serif text-3xl md:text-5xl text-[#24483B] font-bold mb-4 tracking-tight">
           Explore Our Craft Categories
@@ -76,7 +76,7 @@ export default async function CategoriesPage() {
             <Link
               key={cat.id}
               href={`/shop?category=${cat.slug}`}
-              className="group clay-card flex flex-col rounded-[32px] overflow-hidden hover:border-[#24483B]/30 transition-all duration-300 relative"
+              className="group luxe-card flex flex-col rounded-[32px] overflow-hidden transition-all duration-500 relative"
             >
               {/* Category Image with Hover Zoom */}
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#FAF7F2]">
@@ -85,18 +85,18 @@ export default async function CategoriesPage() {
                   alt={cat.name}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142921]/80 via-black/20 to-transparent"></div>
                 
                 {/* Count Badge */}
-                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-xs text-[#24483B] text-xs font-bold px-3 py-1 rounded-full border border-[#EDE3D5] shadow-xs">
+                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-md text-[#24483B] text-[11px] font-bold px-3 py-1 rounded-full border border-[#EDE3D5] shadow-xs">
                   {count} {count === 1 ? "Product" : "Products"}
                 </div>
 
                 {/* Mobile/Bottom Title Overlay */}
-                <div className="absolute bottom-4 left-4 right-4 text-white">
-                  <h3 className="font-serif text-xl md:text-2xl font-bold tracking-tight drop-shadow-xs">
+                <div className="absolute bottom-4 left-5 right-5 text-white">
+                  <h3 className="font-serif text-xl md:text-2xl font-bold tracking-tight drop-shadow-xs group-hover:text-[#EDE3D5] transition-colors">
                     {cat.name}
                   </h3>
                 </div>
@@ -108,11 +108,11 @@ export default async function CategoriesPage() {
                   {cat.description || `Handmade ${cat.name.toLowerCase()} curated for home styling, gifting, and special celebrations.`}
                 </p>
 
-                <div className="flex items-center justify-between pt-3 border-t border-[#EDE3D5]">
-                  <span className="text-xs font-bold text-[#24483B] uppercase tracking-wider group-hover:text-[#C9A45C] transition-colors">
+                <div className="flex items-center justify-between pt-3 border-t border-[#EDE3D5]/80">
+                  <span className="text-xs font-bold text-[#24483B] uppercase tracking-widest group-hover:text-[#C9A45C] transition-colors">
                     Explore Collection
                   </span>
-                  <div className="w-8 h-8 rounded-full bg-[#FAF7F2] group-hover:bg-[#24483B] text-[#24483B] group-hover:text-white flex items-center justify-center transition-all border border-[#EDE3D5] shadow-2xs">
+                  <div className="w-8 h-8 rounded-full bg-[#FAF7F2] group-hover:bg-[#24483B] text-[#24483B] group-hover:text-white flex items-center justify-center transition-all border border-[#EDE3D5] shadow-2xs group-hover:scale-105">
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
                   </div>
                 </div>
@@ -123,32 +123,32 @@ export default async function CategoriesPage() {
       </section>
 
       {/* Bespoke Custom Orders Banner */}
-      <section className="mt-16 md:mt-20 p-8 md:p-12 rounded-3xl bg-gradient-to-r from-[#FAF7F2] via-white to-[#FAF7F2] border border-[#EDE3D5] flex flex-col md:flex-row items-center justify-between gap-6 fade-in-up">
+      <section className="mt-16 md:mt-20 p-8 md:p-12 rounded-[32px] bg-gradient-to-r from-white via-[#FAF7F2] to-white border border-[#EDE3D5] shadow-sm flex flex-col md:flex-row items-center justify-between gap-6 fade-in-up">
         <div className="max-w-xl text-center md:text-left">
-          <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#24483B] bg-[#EDE3D5] px-3.5 py-1 rounded-full mb-3 border border-[#DFD3C3]">
-            <Heart className="w-3 h-3 text-[#D99A9C] fill-[#D99A9C]" />
-            <span>Custom Craft Requests</span>
+          <div className="luxe-badge mb-3">
+            <Sparkles className="w-3 h-3 text-[#C9A45C]" />
+            <span>Artisan Custom Atelier</span>
           </div>
-          <h2 className="font-serif text-2xl md:text-3xl font-bold text-[#24483B] mb-2">
-            Looking for a Custom Colorway or Festive Hamper?
+          <h2 className="font-serif text-2xl md:text-3xl font-bold text-[#24483B] mb-2 tracking-tight">
+            Looking for a Bespoke Colorway or Festive Hamper?
           </h2>
           <p className="font-sans text-[#706E6B] text-sm md:text-base leading-relaxed">
-            Our artisan crochet team creates custom flower bouquets, personalized wedding favors, and bespoke torans suited to your interior palette.
+            Our master crochet artisans craft bespoke floral arrangements, personalized wedding tokens, and festive door torans hand-dyed to match your interior vision.
           </p>
         </div>
 
         <div className="flex items-center gap-3 shrink-0">
           <Link
-            href="/about"
-            className="clay-btn px-6 py-3 rounded-full text-sm font-bold shadow-[0_4px_14px_rgba(36,72,59,0.25)]"
+            href="/custom-gifts"
+            className="clay-btn px-7 py-3.5 rounded-2xl text-xs font-bold uppercase tracking-wider shadow-[0_6px_18px_rgba(36,72,59,0.25)] hover:scale-102 transition-transform"
           >
-            Request Custom Order
+            Curate Custom Box →
           </Link>
           <Link
             href="/shop"
-            className="clay-btn-secondary px-6 py-3 rounded-full text-sm font-bold"
+            className="clay-btn-secondary px-6 py-3.5 rounded-2xl text-xs font-bold uppercase tracking-wider hover:scale-102 transition-transform"
           >
-            All Products
+            Browse All
           </Link>
         </div>
       </section>

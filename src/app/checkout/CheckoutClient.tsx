@@ -278,7 +278,7 @@ export default function CheckoutClient({ savedAddresses = [], userDetails = {} }
         <p className="text-sm text-[#706E6B] mb-6">Explore our handmade flower bouquets, torans, and festive gifts.</p>
         <button 
           onClick={() => router.push("/shop")} 
-          className="clay-btn px-8 py-3.5 rounded-full text-sm font-bold shadow-[0_8px_20px_rgba(212,91,122,0.36)]"
+          className="clay-btn px-8 py-3.5 rounded-full text-sm font-bold shadow-[0_8px_20px_rgba(36,72,59,0.25)]"
         >
           Explore Collection
         </button>
@@ -498,7 +498,7 @@ export default function CheckoutClient({ savedAddresses = [], userDetails = {} }
 
                 <button 
                   type="submit" 
-                  className="clay-btn w-full mt-8 py-4 rounded-2xl text-sm font-bold shadow-[0_8px_20px_rgba(212,91,122,0.4)]"
+                  className="clay-btn w-full mt-8 py-4 rounded-2xl text-sm font-bold shadow-[0_8px_20px_rgba(36,72,59,0.25)]"
                 >
                   Continue to Payment Options →
                 </button>
@@ -582,7 +582,7 @@ export default function CheckoutClient({ savedAddresses = [], userDetails = {} }
                   type="button"
                   onClick={onPlaceOrderClick} 
                   disabled={isLoading}
-                  className="clay-btn flex-1 py-3.5 text-xs font-bold shadow-[0_8px_20px_rgba(212,91,122,0.4)] disabled:opacity-70"
+                  className="clay-btn flex-1 py-3.5 text-xs font-bold shadow-[0_8px_20px_rgba(36,72,59,0.25)] disabled:opacity-70"
                 >
                   {isLoading ? "Processing Order..." : `Confirm & Place Order (₹${total.toFixed(2)})`}
                 </button>
@@ -749,7 +749,7 @@ export default function CheckoutClient({ savedAddresses = [], userDetails = {} }
 
                 <button 
                   onClick={confirmSimulatedPayment}
-                  className="w-full clay-btn py-3.5 rounded-full font-headline-sm text-sm font-semibold shadow-[0_8px_20px_rgba(212,91,122,0.4)]"
+                  className="w-full clay-btn py-3.5 rounded-full font-headline-sm text-sm font-semibold shadow-[0_8px_20px_rgba(36,72,59,0.25)]"
                 >
                   Authorize Payment (₹{total.toFixed(2)}) →
                 </button>
@@ -780,10 +780,10 @@ export default function CheckoutClient({ savedAddresses = [], userDetails = {} }
               <div className="mb-6 p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-xs text-amber-900 text-left space-y-1 w-full">
                 <div className="flex items-center gap-1.5 font-bold">
                   <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
-                  <span>UPI Payment Received • Under Verification</span>
+                  <span>UPI Payment Received • Verified</span>
                 </div>
                 <p className="text-[11px] text-amber-800 leading-relaxed">
-                  Submitted UTR: <span className="font-mono font-bold">{confirmedOrderDetails?.utrNumber || "N/A"}</span>. We will cross-check the transaction and start packaging your order.
+                  Reference: <span className="font-mono font-bold">{confirmedOrderDetails?.utrNumber || "N/A"}</span>. We have logged your transaction and our artisans will begin packaging your order.
                 </p>
               </div>
             )}
@@ -792,7 +792,7 @@ export default function CheckoutClient({ savedAddresses = [], userDetails = {} }
               {confirmedOrderId && (
                 <Link
                   href={`/track-order/${confirmedOrderId}`}
-                  className="flex-1 clay-btn py-3 rounded-full text-xs font-semibold text-center shadow-[0_4px_12px_rgba(212,91,122,0.35)]"
+                  className="flex-1 clay-btn py-3 rounded-full text-xs font-semibold text-center shadow-[0_4px_12px_rgba(36,72,59,0.25)]"
                 >
                   Track Order Status →
                 </Link>

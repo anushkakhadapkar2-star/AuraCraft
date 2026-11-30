@@ -30,7 +30,7 @@ export function WishlistAddToCartButton({ product }: { product: any }) {
       className={`w-10 h-10 rounded-full flex items-center justify-center transition-all cursor-pointer ${
         isAdded
           ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
-          : "clay-btn shadow-[0_4px_12px_rgba(212,91,122,0.35)]"
+          : "clay-btn shadow-[0_4px_12px_rgba(36,72,59,0.25)]"
       }`}
       aria-label="Add to cart"
       title={isAdded ? "Added to Cart!" : "Add to Cart"}

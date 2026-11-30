@@ -53,7 +53,7 @@ export function NavigationProgressBar() {
   return (
     <div className="fixed top-0 left-0 right-0 z-[200] pointer-events-none h-[2.5px]">
       <div
-        className="h-full bg-gradient-to-r from-[#D45B7A] via-[#F2A4B7] to-[#F8CAD5] transition-all duration-300 ease-out shadow-[0_0_8px_rgba(212,91,122,0.8)]"
+        className="h-full bg-gradient-to-r from-[#C9A45C] via-[#E2C889] to-[#24483B] transition-all duration-300 ease-out shadow-[0_0_8px_rgba(201,164,92,0.6)]"
         style={{
           width: `${progress}%`,
           opacity: visible ? 1 : 0,
