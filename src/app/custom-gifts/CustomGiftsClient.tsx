@@ -763,38 +763,10 @@ const OCCASIONS = [
 ];
 
 const WAX_SEALS = [
-  { 
-    id: "botanical", 
-    name: "Botanical Olive Sprig", 
-    icon: "🌿", 
-    gradient: "from-[#2E5A4A] via-[#24483B] to-[#142921]", 
-    shadow: "rgba(36, 72, 59, 0.4)",
-    stampLabel: "ATELIER BOTANICA" 
-  },
-  { 
-    id: "gold", 
-    name: "Imperial Antique Gold", 
-    icon: "✨", 
-    gradient: "from-[#E2C889] via-[#C9A45C] to-[#8C6D32]", 
-    shadow: "rgba(201, 164, 92, 0.45)",
-    stampLabel: "AURA CRAFT • GOLD" 
-  },
-  { 
-    id: "rose", 
-    name: "Blush Rose Petal", 
-    icon: "🌹", 
-    gradient: "from-[#E8B6B8] via-[#D99A9C] to-[#995356]", 
-    shadow: "rgba(217, 154, 156, 0.45)",
-    stampLabel: "EVERLASTING ROSE" 
-  },
-  { 
-    id: "crown", 
-    name: "Royal Crown Monogram", 
-    icon: "👑", 
-    gradient: "from-[#966848] via-[#7E563B] to-[#452A18]", 
-    shadow: "rgba(126, 86, 59, 0.45)",
-    stampLabel: "ROYAL ARCHIVE" 
-  },
+  { id: "rose", name: "Blush Rose Petal", icon: "🌹" },
+  { id: "heart", name: "Antique Heart", icon: "❤️" },
+  { id: "crown", name: "Royal Crown", icon: "👑" },
+  { id: "botanical", name: "Botanical Olive Sprig", icon: "🌿" },
 ];
 
 const NOTE_SUGGESTIONS = [
@@ -1569,62 +1541,6 @@ export function CustomGiftsClient() {
                     </div>
                   );
                 })}
-              </div>
-            </div>
-
-            {/* Live Calligraphy Letter & Wax Seal Unboxing Preview */}
-            <div className="mt-6 p-6 sm:p-7 rounded-3xl bg-[#FAF7F2] border border-[#E6DDCF] shadow-[inset_0_2px_4px_rgba(41,40,37,0.02)] relative overflow-hidden">
-              <div className="flex items-center justify-between mb-4">
-                <span className="text-[10px] uppercase tracking-widest font-bold text-[#C9A45C] flex items-center gap-1.5">
-                  <Sparkles className="w-3 h-3" />
-                  <span>Live Studio Unboxing Preview</span>
-                </span>
-                <span className="text-[10px] text-[#706E6B] font-semibold bg-white px-2.5 py-0.5 rounded-full border border-[#EDE3D5]">
-                  Deckle-Edge Cotton Cardstock
-                </span>
-              </div>
-
-              {/* The Handcrafted Letter Card */}
-              <div className="bg-white rounded-2xl p-6 sm:p-8 border border-[#EDE3D5] shadow-[0_8px_24px_rgba(41,40,37,0.04)] relative">
-                
-                {/* 3D Wax Seal Stamp Emblem at Top Center */}
-                <div className="flex justify-center -mt-10 mb-4">
-                  <div 
-                    className={`w-14 h-14 rounded-full bg-gradient-to-br ${selectedWaxSeal.gradient || 'from-[#2E5A4A] to-[#142921]'} flex flex-col items-center justify-center text-white shadow-lg border-2 border-white/40 ring-4 ring-[#EDE3D5] relative transition-transform hover:scale-105 select-none`}
-                    style={{
-                      boxShadow: `0 8px 20px ${selectedWaxSeal.shadow || 'rgba(36,72,59,0.35)'}, inset 0 2px 4px rgba(255,255,255,0.4), inset 0 -3px 6px rgba(0,0,0,0.3)`
-                    }}
-                  >
-                    <span className="text-base drop-shadow-sm">{selectedWaxSeal.icon}</span>
-                    <span className="text-[7px] uppercase font-bold tracking-tighter opacity-90 text-[#FAF7F2]">
-                      AURA
-                    </span>
-                  </div>
-                </div>
-
-                {/* Letter Header */}
-                <div className="text-center pb-4 border-b border-[#EDE3D5]/80">
-                  <p className="text-[10px] uppercase tracking-widest font-bold text-[#C9A45C] mb-1">
-                    {selectedOccasion}
-                  </p>
-                  <p className="font-serif font-bold text-base sm:text-lg text-[#24483B]">
-                    Dearest {recipientName || "Someone Special"},
-                  </p>
-                </div>
-
-                {/* Letter Body in Elegant Serif / Cursive */}
-                <div className="py-5 text-center px-2 sm:px-6">
-                  <p className="font-serif italic text-sm sm:text-base text-[#292825] leading-relaxed">
-                    "{noteMessage || "A handmade treasure crafted with love, patience, and everlasting warmth for you."}"
-                  </p>
-                </div>
-
-                {/* Letter Sign-off */}
-                <div className="text-center pt-3 border-t border-[#EDE3D5]/80">
-                  <p className="text-xs font-serif font-bold text-[#24483B] italic">
-                    {senderName ? `With love, ${senderName}` : "Handcrafted with Love • Aura Craft Studio"}
-                  </p>
-                </div>
               </div>
             </div>
           </section>
