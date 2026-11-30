@@ -5,6 +5,7 @@ import { db } from "@/lib/firebase/client";
 import { doc, getDoc, collection, getDocs, query, where, limit } from "firebase/firestore";
 import { ProductCard } from "@/components/product/ProductCard";
 import { HomeHeroSlider } from "@/components/home/HomeHeroSlider";
+import { EditorialLookbook } from "@/components/home/EditorialLookbook";
 import { InfiniteMovingCards } from "@/components/ui/aceternity/InfiniteMovingCards";
 import { BackgroundGradient } from "@/components/ui/aceternity/BackgroundGradient";
 import { 
@@ -306,34 +307,8 @@ export default async function Home() {
           </div>
         </section>
       )}
-      {newArrivals.length > 0 && (
-        <section className="fade-in-up">
-          <div className="flex justify-between items-end mb-8 border-b border-[#E6DDCF] pb-4">
-            <div>
-              <div className="clay-badge mb-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#C9A45C]" />
-                <span>Fresh Off The Loom</span>
-              </div>
-              <h2 className="font-serif text-2xl md:text-3xl font-bold text-[#24483B]">
-                New Handmade Arrivals
-              </h2>
-            </div>
-            <Link 
-              href="/shop?new=true" 
-              className="text-[#24483B] hover:text-[#C9A45C] font-bold text-xs uppercase tracking-wider flex items-center gap-1 transition-colors"
-            >
-              <span>View all new items</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            {newArrivals.map((product) => (
-              <ProductCard key={product.id} product={product} />
-            ))}
-          </div>
-        </section>
-      )}
+      {/* 6.5 Interactive Editorial Lookbook */}
+      <EditorialLookbook />
 
       {/* 7. Pinterest-Style Inspiration Moodboard ("Styled in Real Homes") */}
       <section className="fade-in-up">

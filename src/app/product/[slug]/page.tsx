@@ -7,6 +7,7 @@ import { db as serverDb } from "@/lib/firebase/client";
 import { collection, query, where, limit, getDocs } from "firebase/firestore";
 import { WishlistButton } from "@/components/product/WishlistButton";
 import { ProductReviews } from "@/components/product/ProductReviews";
+import { CraftAnatomySection } from "@/components/product/CraftAnatomySection";
 import { ProductGallery } from "@/components/product/ProductGallery";
 import { RecentlyViewedProducts } from "@/components/product/RecentlyViewedProducts";
 import { MessageCircle, Heart, Sparkles, CheckCircle2, Star } from "lucide-react";
@@ -198,6 +199,13 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           </div>
         </div>
       </section>
+
+      {/* Artisanal Anatomy & Craft Heritage Section */}
+      <CraftAnatomySection 
+        productName={product.name} 
+        categoryName={product.categoryName} 
+        material={product.material} 
+      />
 
       {/* Product Reviews */}
       <ProductReviews 
